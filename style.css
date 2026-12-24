@@ -88,6 +88,13 @@
 @import url("blocks/modal/modal-responsive.css");
 @import url("blocks/modal/modifiers/modal--wide.css");
 
+/* Улучшение доступности при навигации с клавиатуры */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 2px #ffffff;
+}
+
 /* Поддержка системной настройки уменьшения анимаций */
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
