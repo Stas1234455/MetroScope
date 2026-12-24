@@ -1,0 +1,6 @@
+.nav__brand{display:flex;gap:9px;align-items:center;font:800 21px/1 var(--heading);letter-spacing:-.045em;color:var(--deep);text-decoration:none;margin-right:auto}
+.nav__brand img{width:36px;height:36px}
+.nav__links{display:none;position:absolute;left:0;top:100%;width:100%;background:#fff;padding:12px var(--pad) 18px;box-shadow:0 12px 18px #15304915}
+.nav__link{display:flex;align-items:center;color:var(--ink);font-weight:600;text-decoration:none;font-size:14px;min-height:43px;position:relative;border-radius:6px;padding:0 8px;white-space:nowrap}
+.nav__menu,.nav__save{min-height:42px;min-width:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--deep);text-decoration:none;font-size:14px;font-weight:bold;border-radius:12px}
+.nav__save{background:var(--mist);padding-inline:11px}

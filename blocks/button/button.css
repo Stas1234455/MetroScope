@@ -1,0 +1,2 @@
+.button{font:700 14px/1.35 var(--body);background:var(--primary);color:white;min-height:46px;display:inline-flex;justify-content:center;align-items:center;gap:9px;text-decoration:none;border-radius:12px;padding:11px 17px;border:1px solid transparent;transition:background .17s,color .17s,transform .17s}
+.button:hover{background:#143d58}
