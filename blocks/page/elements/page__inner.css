@@ -1,0 +1,1 @@
+.page__inner{width:min(1200px,100% - var(--pad) * 2);margin-inline:auto}

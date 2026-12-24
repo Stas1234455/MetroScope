@@ -1,7 +1,7 @@
-@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/manrope-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/manrope-cyrillic-wght-normal.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:"Open Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/open-sans-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Open Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/open-sans-cyrillic-wght-normal.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url("../../fonts/manrope-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url("../../fonts/manrope-cyrillic-wght-normal.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url("../../fonts/open-sans-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url("../../fonts/open-sans-cyrillic-wght-normal.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 
 :root{--primary:#22577a;--deep:#133b56;--green:#57a773;--leaf:#256544;--accent:#f4a259;--bg:#f6f8fa;--ink:#172f41;--muted:#496173;--white:#fff;--line:#d7e2e9;--mist:#e8f1f7;--danger:#a1212e;--gap:16px;--pad:16px;--round:18px;--heading:Manrope,Arial,sans-serif;--body:"Open Sans",Arial,sans-serif}
 *{box-sizing:border-box}

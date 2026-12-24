@@ -1,0 +1,6 @@
+.section__box{min-width:0;border:1px solid var(--line);background:white;border-radius:var(--round);padding:18px}
+.section__box p{margin-top:12px}
+.section__box+.section__box{margin-top:16px}
+.section__box details{border-bottom:1px solid var(--line)}
+.section__box details:last-child{border-bottom:0}
+.section--metrics details.section__box{margin-top:12px;padding:0 20px}

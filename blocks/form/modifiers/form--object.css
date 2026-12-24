@@ -1,0 +1,2 @@
+@media(min-width:768px){.form--object{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1080px){.form--object{grid-template-columns:repeat(4,minmax(0,1fr))}}

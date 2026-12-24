@@ -1,0 +1,8 @@
+.hero--home h1{font-size:36px;line-height:1.06;letter-spacing:-.047em}
+.hero--home .hero__copy{padding-block:32px}
+.hero--home:after{background:linear-gradient(90deg,#092a42f5,#0d314ace 65%,#0d314a70)}
+@media(min-width:768px){.hero--home{grid-template-columns:1fr auto;min-height:410px}.hero--home .hero__copy{width:100%;padding:46px 10px 46px 38px}.hero--home h1{font-size:54px}.hero--home:after{background:linear-gradient(90deg,#0c2d46f2,#0c2d46c9 42%,#0c2d461a 94%)}}
+@media(min-width:1280px){.hero--home{min-height:475px}.hero--home .hero__copy{padding:58px 0 58px 54px;max-width:630px}.hero--home h1{font-size:68px;margin-block:20px}.hero--home .section__actions{margin-top:30px}.hero--home:after{background:linear-gradient(90deg,#0a2d47f5 0%,#0b2c45d6 34%,#12385429 80%)}}
+@media(max-width:480px){.hero--home .hero__copy .button{width:100%}}
+@media(min-width:768px) and (max-width:1000px){.hero:not(.hero--home) .hero__copy{max-width:79%}}
+.hero:not(.hero--home):after{background:linear-gradient(90deg,#0c304cfa 0%,#0c304cdd 55%,#0c304c8c 78%,#0c304c26)}

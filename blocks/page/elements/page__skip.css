@@ -1,0 +1,2 @@
+.page__skip{position:fixed;z-index:2000;left:10px;top:8px;padding:10px;background:white;transform:translateY(-180%)}
+.page__skip:focus{transform:none}

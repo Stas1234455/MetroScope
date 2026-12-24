@@ -1,0 +1,2 @@
+.page__overline{letter-spacing:.12em;text-transform:uppercase;font-weight:750;color:var(--primary);font-size:12px;display:flex;align-items:center;gap:9px}
+.page__overline:before{content:'';display:inline-block;width:22px;height:3px;background:var(--accent);border-radius:4px}

@@ -1,0 +1,4 @@
+.hero__stat{justify-self:start;margin:0 20px 20px;align-self:end;background:#12344ed9;backdrop-filter:blur(14px);padding:14px 19px;border-radius:16px;border:1px solid #ffffff55;display:grid;gap:3px}
+.hero__stat strong{font:800 32px/1.16 var(--heading);letter-spacing:-.04em}
+.hero__stat span{display:flex;align-items:center;gap:8px;font-size:14px}
+.hero__stat svg{color:var(--accent)}

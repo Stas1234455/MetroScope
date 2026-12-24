@@ -1,0 +1,9 @@
+.section__metric{display:flex;align-items:center;gap:16px;padding:13px 0}
+.section__metric+.section__metric{border-top:1px solid var(--line)}
+.section__metric>svg{width:46px;height:46px;padding:11px;color:var(--primary);border-radius:15px;background:#e4eff6}
+.section__metric:nth-child(2)>svg{background:#e6f4eb;color:var(--leaf)}
+.section__metric:nth-child(3)>svg{background:#fff0e2;color:#8c4a16}
+.section__metric span{display:block;color:var(--muted);font-size:14px}
+.section__metric strong{font:800 23px/1.3 var(--heading);letter-spacing:-.032em}
+.section__metric button{color:var(--primary);margin-left:5px;vertical-align:middle}
+.section__metric button svg{width:17px;height:17px;vertical-align:baseline}

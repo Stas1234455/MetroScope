@@ -1,0 +1,2 @@
+input:disabled,select:disabled{background:#e7eef2;color:#475b68}
+@media(min-width:768px){.form{grid-template-columns:repeat(2,minmax(0,1fr))}}

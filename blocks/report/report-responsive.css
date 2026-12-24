@@ -1,0 +1,3 @@
+.report__cluster:focus-visible,.report__pin:focus-visible{outline:4px solid #92192b}
+@media(min-width:768px){.report__chart{height:360px}.report__map{height:480px}}
+@media(min-width:1280px){.report__map{height:565px}}

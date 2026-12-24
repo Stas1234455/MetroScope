@@ -56,7 +56,7 @@ python scripts/styles.py
 
 ## Исходники и зависимости
 
-Десять HTML5-страниц в корне. Папка blocks/ содержит 9 блоков Nested БЭМ с elements/ и modifiers/. Весь собственный CSS собран из 27 модулей в style.css. JavaScript в js/ построен из общего файла и сценариев страниц. В vendor/ лежат Chart.js 4.4.9 (MIT), Leaflet 1.9.4 (BSD-2-Clause), Leaflet.markercluster 1.5.3 (MIT) и обобщённая схема районов. В fonts/ локальные Manrope и Open Sans (SIL Open Font License), в images/ — фотографии, собственный знак и пиктограммы Lucide (лицензия в images/LUCIDE-LICENSE). Сторонние лицензии включены в соответствующие папки. Авторский код — [MIT](LICENSE).
+Десять HTML5-страниц в корне. Папка blocks/ содержит 9 блоков Nested БЭМ с elements/ и modifiers/. Каждый элемент и модификатор вынесен в отдельный файл, style.css подключает все модули через @import. JavaScript в js/ построен из общего файла и сценариев страниц. В vendor/ лежат Chart.js 4.4.9 (MIT), Leaflet 1.9.4 (BSD-2-Clause), Leaflet.markercluster 1.5.3 (MIT) и обобщённая схема районов. В fonts/ локальные Manrope и Open Sans (SIL Open Font License), в images/ — фотографии, собственный знак и пиктограммы Lucide (лицензия в images/LUCIDE-LICENSE). Сторонние лицензии включены в соответствующие папки. Авторский код — [MIT](LICENSE).
 
 ## Данные и иллюстрации
 

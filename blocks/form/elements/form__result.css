@@ -1,0 +1,3 @@
+.form__result{background:var(--mist);border-radius:14px;padding:18px;display:grid;gap:8px;margin-top:16px}
+.form__result:empty{display:none}
+.form__result strong{font:800 26px/1.3 var(--heading)}

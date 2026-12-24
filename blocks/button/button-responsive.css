@@ -1,0 +1,6 @@
+.button .page__icon{width:18px;height:18px}
+.button[aria-pressed=true],.button[aria-current]{background:var(--deep);color:white}
+.button[aria-pressed=true] svg{fill:currentColor}
+.button:active:not(:disabled){transform:translateY(2px)}
+button:disabled{cursor:not-allowed;background:#e1e7eb;color:#465867;border-color:transparent}
+@media(min-width:768px){.hero .button{font-size:15px;min-height:50px;padding-inline:22px}}

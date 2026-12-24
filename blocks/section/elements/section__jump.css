@@ -1,0 +1,2 @@
+.section__jump{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px;background:var(--deep);color:white;border-radius:var(--round);margin:34px 0}
+.section__jump h2{font-size:23px}

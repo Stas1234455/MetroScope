@@ -1,0 +1,7 @@
+summary{font-weight:700;padding:15px 0;color:var(--deep)}
+details p:last-child{margin-bottom:15px}
+summary:hover,a:hover{text-decoration-thickness:2px}
+.section--metrics details summary{font-size:15px}
+@media(min-width:768px){.section{margin:46px 0}.section__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section__split{grid-template-columns:1.15fr 1fr;align-items:center;gap:32px}.section__metrics{grid-template-columns:1.12fr .92fr 1fr;padding:20px 8px}.section__metric{padding:8px 12px;gap:10px}.section__metric+.section__metric{border:0;border-left:1px solid var(--line)}.section__metric strong{font-size:20px}.section__metric>svg{height:38px;width:38px;padding:8px}.section__metric span{font-size:13px}.section__box{padding:26px}.section__jump{padding:30px 36px}.section__jump h2{font-size:26px}}
+@media(min-width:1024px){.section__metric{padding:8px 26px;gap:16px}.section__metric strong{font-size:26px}.section__metric span{font-size:15px}.section__metric>svg{width:54px;height:54px;padding:14px}}
+@media(min-width:1280px){.section{margin:58px 0}.section__metric{padding:8px 34px}.section__metrics{padding:26px 8px}.section__metric strong{font-size:30px}.section__split{gap:56px}.section__box{padding:32px}}

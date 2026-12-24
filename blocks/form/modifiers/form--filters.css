@@ -1,0 +1,2 @@
+@media(min-width:768px){.form--filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1080px){.form--filters{grid-template-columns:1fr 1fr 1.3fr auto}}

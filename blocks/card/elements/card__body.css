@@ -1,0 +1,4 @@
+.card__body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card__body .section__actions{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);justify-content:space-between}
+.card__body small{color:var(--muted)}
+.card__body p{font-size:15px}

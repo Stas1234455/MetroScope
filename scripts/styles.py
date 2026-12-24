@@ -1,7 +1,8 @@
-"""В корне проекта: python scripts/styles.py"""
+"""Проверка: все модули blocks/ подключены в style.css ровно один раз.
+Запуск из корня проекта: python scripts/styles.py"""
+import re
 from pathlib import Path
-links=[]
-for name in 'page nav hero button section card form report modal'.split():
-    p=Path('blocks')/name
-    links += [p/(name+'.css'),p/'elements'/(name+'__elements.css'),p/'modifiers'/(name+'--states.css')]
-Path('style.css').write_text('/* Собрано scripts/styles.py из модулей Nested БЭМ. */\n'+'\n'.join('/* '+p.as_posix()+' */\n'+p.read_text(encoding='utf-8') for p in links),encoding='utf-8')
+linked = re.findall(r'@import url\("([^"]+)"\)', Path('style.css').read_text(encoding='utf-8'))
+files = sorted(p.as_posix() for p in Path('blocks').rglob('*.css'))
+assert sorted(linked) == files, set(files) ^ set(linked)
+print('Подключено модулей:', len(linked))

@@ -1,0 +1,2 @@
+.report__area{font:700 12px/1 var(--body);color:#375568;text-shadow:1px 1px 1px white;white-space:nowrap}
+.leaflet-marker-icon.report__area{pointer-events:none}
