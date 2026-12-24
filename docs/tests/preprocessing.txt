@@ -1,0 +1,46 @@
+Размер CSV, число строк и полей 5018236 34857 21
+Suburb               0
+Address              0
+Rooms                0
+Type                 0
+Price             7610
+Method               0
+SellerG              0
+Date                 0
+Distance             1
+Postcode             1
+Bedroom2          8217
+Bathroom          8226
+Car               8728
+Landsize         11810
+BuildingArea     21115
+YearBuilt        19306
+CouncilArea          3
+Lattitude         7976
+Longtitude        7976
+Regionname           3
+Propertycount        3
+         size  count
+Method              
+PI       4850   3255
+PN        308      0
+S       19744  17515
+SA        226    190
+SN       1317      0
+SP       5095   3603
+SS         36      0
+VB       3108   2684
+W         173      0
+Число строк по кодам после отсечения {'S': 17353, 'SP': 3589, 'PI': 3212, 'VB': 2631, 'SA': 189}
+Все цены после очистки 26974 865000.0 1016466.1759472084
+{'n': 21131, 'median': 852000.0, 'mean': 994023.44, 'all': {'n': 26974, 'median': 865000.0, 'mean': 1016466.18}} {'rows': 34857, 'duplicates': 1, 'missing': 7610, 'missingAfterDedup': 7609, 'priced': 27247, 'beforeMedian': 870000.0, 'beforeMean': 1050173.344955408, 'p99': 3400540.0, 'removed': 273, 'kept': 26974, 'sales': 21131, 'noGeo': 4754, 'noArea': 12900, 'period': ['2016-01-28', '2018-03-17']}
+Районов всего и в каталоге 345 269
+Первые по медиане [('Canterbury', 1843000.0, 47), ('Albert Park', 1800000.0, 65), ('Eaglemont', 1721500.0, 30)]
+Интервалы {'0–<5': {'n': 2794, 'median': 1000000.0, 'mean': 1101129.82}, '5–<10': {'n': 6548, 'median': 946500.0, 'mean': 1094762.93}, '10–<15': {'n': 7056, 'median': 850000.0, 'mean': 988241.75}, '15–<20': {'n': 2374, 'median': 778250.0, 'mean': 889008.24}, '20–<30': {'n': 1758, 'median': 690000.0, 'mean': 739868.1}, '30+': {'n': 600, 'median': 582500.0, 'mean': 624668.95}}
+Типы {'h': {'n': 14482, 'median': 975000.0, 'mean': 1117097.9}, 't': {'n': 2108, 'median': 848500.0, 'mean': 918781.22}, 'u': {'n': 4541, 'median': 595000.0, 'mean': 636447.19}}
+Точек с координатами 1951 площадей 989
+Цена, минимум и максимум 190000 3400000
+data/regions.json 1452 байт
+data/suburbs.json 209150 байт
+data/factors.json 2592 байт
+data/sales.json 376076 байт

@@ -1,0 +1,10 @@
+index Рынок жилья Мельбурна — MetroScope
+suburbs Каталог районов — MetroScope
+suburb Richmond — MetroScope
+objects Каталог объектов — MetroScope
+map Карта продаж — MetroScope
+factors Что влияет на цену — MetroScope
+compare Сравнение районов — MetroScope
+mortgage Ипотечный калькулятор — MetroScope
+favorites Избранное — MetroScope
+about О данных — MetroScope
