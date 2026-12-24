@@ -28,3 +28,6 @@ summary:hover,a:hover{text-decoration-thickness:2px}
 .section__reading{max-width:84ch}
 .section__jump{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px;background:var(--deep);color:white;border-radius:var(--round);margin:34px 0}
 .section__jump h2{font-size:23px}
+
+.section--metrics details.section__box{margin-top:12px;padding:0 20px}
+.section--metrics details summary{font-size:15px}
