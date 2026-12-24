@@ -1,0 +1,6 @@
+.report__pin--t{background:var(--green);border-radius:4px}
+.report__pin--u{background:#fff;border:5px solid var(--primary)}
+.report__cluster:focus-visible,.report__pin:focus-visible{outline:4px solid #92192b}
+.report--plain th,.report--plain td{min-width:108px;padding:10px}
+@media(min-width:768px){.report__chart{height:360px}.report__map{height:480px}}
+@media(min-width:1280px){.report__map{height:565px}}

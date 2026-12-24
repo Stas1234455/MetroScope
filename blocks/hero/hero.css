@@ -1,0 +1,4 @@
+.hero{display:grid;overflow:hidden;isolation:isolate;position:relative;margin:20px 0 24px;border-radius:var(--round);background:var(--deep);color:white}
+.hero h1{margin:15px 0}
+.hero .page__overline{color:white}
+.hero .page__icon{width:19px;height:19px}

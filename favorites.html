@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Избранное — MetroScope</title>
+<meta name="description" content="Соберите до пяти районов для сравнения и сохраните интересующие объекты на этом устройстве.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+<link rel="stylesheet" href="style.css">
+<script defer src="js/core.js"></script>
+<script defer src="js/favorites.js"></script>
+</head>
+<body data-page="favorites">
+<a class="page__skip" href="#main">К содержанию</a>
+<header class="nav"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a>
+<nav class="nav__links" aria-label="Разделы" id="navigation"><a class="nav__link" href="index.html">Обзор</a><a class="nav__link" href="suburbs.html">Районы</a><a class="nav__link" href="objects.html">Объекты</a><a class="nav__link" href="map.html">Карта</a><a class="nav__link" href="factors.html">Факторы</a><a class="nav__link" href="compare.html">Сравнение</a><a class="nav__link" href="mortgage.html">Ипотека</a><a class="nav__link" href="about.html">О данных</a></nav>
+<a class="nav__save" href="favorites.html" aria-label="Избранное" aria-current="page"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Heart"></use></svg><span id="savedCount">0</span></a>
+<button type="button" class="nav__menu" aria-label="Меню разделов" aria-controls="navigation" aria-expanded="false"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Menu"></use></svg></button>
+</div></header>
+<main id="main" class="page__inner" tabindex="-1">
+<section class="hero">
+<img class="hero__media" src="images/river-960.webp" width="960" height="640" fetchpriority="high" loading="eager" alt="Набережная Ярры с видом на высотные здания" srcset="images/river-480.webp 480w, images/river-960.webp 960w" sizes="(min-width:1280px) 1200px, 100vw">
+<div class="hero__copy"><span class="page__overline">Мельбурн · 2016–2018</span><h1 id="heading">Избранное</h1>
+<p class="hero__lead" id="lead">Соберите до пяти районов для сравнения и сохраните интересующие объекты на этом устройстве.</p></div></section>
+<div id="status" role="status" class="page__status">Загружаются данные…</div>
+<section class="section " ><h2>Сохранённые районы</h2><div id="saved" class="section__grid"></div><div id="favActions" class="section__actions"></div></section><section class="section " ><h2>Сохранённые объекты</h2><div id="savedSales" class="section__grid"></div></section><section class="section section__split"><div><span class="page__overline">Практика анализа</span><h2>Как составить короткий список</h2><p>Начните с районов, где встречается подходящий тип жилья. Откройте каталог и выберите, например, квартиры. Сначала расположите районы по количеству продаж, чтобы увидеть группы с достаточным числом наблюдений. Откройте несколько профилей и сохраните наиболее интересные варианты нажатием на сердце.</p><p>В списке районов можно держать до пяти названий. Если список заполнен, сначала удалите один из вариантов. Удаление возвращает место в подборке и не затрагивает сведения о сделках. В отдельной группе сохраняются конкретные объекты. Даже после удаления района из списка выбранная продажа останется доступной.</p></div><img class="section__photo" src="images/brick-960.webp" width="960" height="719" loading="lazy" alt="Кирпичный фасад Gordon Apartments в центре Мельбурна" srcset="images/brick-480.webp 480w, images/brick-960.webp 960w" sizes="(min-width:768px) 560px, 100vw"></section><section class="section section--note" ><h2>Что хранится в браузере</h2><p>В избранное записываются названия районов и номера выбранных объектов. При следующем открытии страницы цены снова загружаются из файлов проекта. Такой порядок позволяет восстановить карточку без копирования всей записи в память браузера. Для повторного просмотра используйте тот же адрес сайта и тот же профиль браузера.</p><p>Список не синхронизируется между устройствами. После очистки локальных данных или завершения приватного сеанса он может исчезнуть. Если сохранение запрещено настройками браузера, на странице появится предупреждение. В этом случае подборка доступна в пределах текущей страницы.</p><p>Для сравнения первых двух сохранённых районов воспользуйтесь кнопкой под списком. Проверьте общую медиану и разницу по выбранному типу жилья. Чтобы проверить отдельную продажу, откройте сведения об объекте и перенесите сумму в калькулятор. Сохранение объекта не означает бронирования или отправки заявки.</p></section><section class="section__jump"><h2>Продолжить подбор</h2><a class="button button--orange" href="suburbs.html">Каталог районов<svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#ArrowRight"></use></svg></a></section>
+</main>
+<footer class="page__foot"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a><span>Мельбурн · 2016–2018 · Австралийские доллары (AUD)</span><span>Данные <a href="https://www.kaggle.com/datasets/anthonypino/melbourne-housing-market">Tony Pino · Kaggle</a> · <a href="about.html">Методика</a></span></div></footer>
+<div class="page__notice" role="status" id="notice"></div>
+<dialog class="modal" id="modal" aria-modal="true" aria-labelledby="modalTitle"><div class="modal__inner">
+<div class="section__head"><h2 id="modalTitle">Справка</h2><button type="button" class="button button--icon" id="close" aria-label="Закрыть окно"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#X"></use></svg></button></div>
+<div id="modalBody"></div></div></dialog>
+<noscript>Для загрузки показателей и работы инструментов включите JavaScript.</noscript>
+</body></html>

@@ -1,0 +1,12 @@
+.hero__media{position:absolute;inset:0;z-index:-2;height:100%;object-position:65% 58%}
+.hero:after{content:'';z-index:-1;position:absolute;inset:0;background:linear-gradient(90deg,#0d2f49fa 0%,#0d324edf 45%,#0e35524a 100%)}
+.hero__copy{padding:26px 20px;max-width:690px;align-self:center}
+.hero__copy p{max-width:555px;color:white}
+.hero__stat{justify-self:start;margin:0 20px 20px;align-self:end;background:#12344ed9;backdrop-filter:blur(14px);padding:14px 19px;border-radius:16px;border:1px solid #ffffff55;display:grid;gap:3px}
+.hero__stat strong{font:800 32px/1.16 var(--heading);letter-spacing:-.04em}
+.hero__stat span{display:flex;align-items:center;gap:8px;font-size:14px}
+.hero__stat svg{color:var(--accent)}
+.hero__copy .section__actions{margin-top:21px}
+.hero__copy .form__field{margin-top:14px;max-width:395px;color:white}
+.hero__copy input{color:var(--ink)}
+.hero__lead{font-size:16px;line-height:1.55}

@@ -1,0 +1,4 @@
+.card--text{padding:22px;gap:8px}
+.card--text p{margin-top:0!important}
+.card--text svg{color:var(--primary);width:27px;height:27px;margin-bottom:6px}
+.card--sale .card__body{gap:10px}
