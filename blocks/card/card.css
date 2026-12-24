@@ -1,0 +1,4 @@
+.card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:var(--round);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:box-shadow .2s}
+.card:hover{box-shadow:0 8px 24px #133f5510}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}

@@ -1,0 +1,10 @@
+.card__body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card__photo{aspect-ratio:2.3;object-fit:cover}
+.card__line{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.card__value{font:800 24px/1.2 var(--heading);letter-spacing:-.03em;color:var(--deep)}
+.card__region{color:var(--muted);font-size:14px;display:flex;align-items:center;gap:6px}
+.card__region svg{width:16px;height:16px}
+.card__body .section__actions{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);justify-content:space-between}
+.card__tag{padding:5px 10px;border-radius:12px;background:#e6f3eb;color:#245638;font-weight:700;font-size:13px}
+.card__body small{color:var(--muted)}
+.card__body p{font-size:15px}

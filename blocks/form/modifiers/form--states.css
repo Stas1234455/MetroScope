@@ -1,0 +1,4 @@
+.form--checked input:invalid,input[aria-invalid=true],select[aria-invalid=true]{border:2px solid var(--danger);background:#fff5f4}
+input:disabled,select:disabled{background:#e7eef2;color:#475b68}
+@media(min-width:768px){.form{grid-template-columns:repeat(2,minmax(0,1fr))}.form--filters{grid-template-columns:repeat(3,minmax(0,1fr))}.form--object{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1080px){.form--filters{grid-template-columns:1fr 1fr 1.3fr auto}.form--object{grid-template-columns:repeat(4,minmax(0,1fr))}}
