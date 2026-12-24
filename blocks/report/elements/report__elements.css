@@ -1,0 +1,9 @@
+.report__chart{height:295px;position:relative;margin:20px 0}
+.report__chart canvas{max-width:100%}
+.report__map{height:365px;border-radius:16px;background:#b9dce9;isolation:isolate;position:relative;z-index:0;margin:18px 0}
+.report__map .leaflet-control-attribution{background:#fff;color:var(--ink);font-size:11px}
+.report__map .leaflet-control-attribution a{color:var(--deep)}
+.report__cluster,.report__pin{display:grid;place-items:center;color:white;background:var(--deep);font:700 14px var(--body);border:2px solid white;border-radius:100%;box-shadow:0 0 0 5px #22577a30}
+.report__pin{background:var(--accent);border:3px solid var(--deep)}
+.report__area{font:700 12px/1 var(--body);color:#375568;text-shadow:1px 1px 1px white;white-space:nowrap}
+.report__caption{background:#f0f5f8;font-size:15px;padding:16px;border-radius:12px;margin-top:12px}

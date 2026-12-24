@@ -1,0 +1,2 @@
+.modal--wide{max-width:min(900px,94vw)}
+@media(min-width:768px){.modal__inner{padding:30px}}

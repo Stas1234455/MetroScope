@@ -1,0 +1,5 @@
+.report{max-width:100%;overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:14px;background:#fff}
+.report table{border-collapse:collapse;text-align:left;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.report th,.report td{padding:13px 16px;border-bottom:1px solid var(--line);min-width:135px;vertical-align:middle}
+.report thead,.report tbody th{background:#edf4f8;color:var(--deep)}
+.report tr:last-child td,.report tbody tr:last-child th{border:0}
