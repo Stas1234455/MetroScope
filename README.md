@@ -81,3 +81,8 @@ python scripts/styles.py
 - Google Colab — `https://colab.research.google.com/github/Stas1234455/MetroScope/blob/main/MetroScope.ipynb`
 
 В корне архива отдельно расположен MetroScope.bundle с полной историей. Для восстановления репозитория выполнить `git clone MetroScope.bundle MetroScope-Git`. Ветки объединены локально. Слияния через GitHub Pull Request и испытание опубликованной версии в Safari требуют отдельного выполнения. Перед сдачей следует проверить фактические ссылки и заменить этот раздел действующими адресами.
+
+## Project links
+
+- Repository: https://github.com/Stas1234455/MetroScope
+- Website: https://stas1234455.github.io/MetroScope/
