@@ -1,0 +1,9 @@
+digraph site {
+ graph [rankdir=LR, bgcolor="white", nodesep=.17,ranksep=.36,pad=.08]
+ node [shape=box, style="rounded,filled",fontname="DejaVu Sans",fontsize=13,color="#7894a6", fillcolor="#f4f7fa",fontcolor="#163b50",margin=".16,.11"]
+ edge [color="#58778d",penwidth=1.2,arrowsize=.58]
+ home [label="MetroScope\nОбзор рынка",fillcolor="#184764",fontcolor="white"]
+ find [label="Поиск",fillcolor="#dcebf4"];anal [label="Анализ",fillcolor="#dcebf4"];tools [label="Инструменты",fillcolor="#dcebf4"];fund [label="Методика",fillcolor="#dcebf4"]
+ catalog [label="Районы"]; card [label="Профиль района"];objects [label="Объекты"]; map [label="Карта продаж"]; factors [label="Факторы цены"]; compare [label="Сравнение"]; mortgage [label="Ипотека"]; fav [label="Избранное"];about [label="О данных"]
+ home -> {find anal tools fund};find->{catalog objects};catalog->card;anal->{map factors compare};tools->{mortgage fav}; fund->about;
+}
