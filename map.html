@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта продаж — MetroScope</title>
+<meta name="description" content="Выберите группу точек, чтобы приблизить участок. Отдельный маркер открывает сведения о продаже.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="vendor/leaflet/MarkerCluster.css"><script defer src="vendor/leaflet/leaflet.js"></script><script defer src="vendor/leaflet/leaflet.markercluster.js"></script><script defer src="vendor/districts.js"></script>
+<link rel="stylesheet" href="style.css">
+<script defer src="js/core.js"></script>
+<script defer src="js/map.js"></script>
+</head>
+<body data-page="map">
+<a class="page__skip" href="#main">К содержанию</a>
+<header class="nav"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a>
+<nav class="nav__links" aria-label="Разделы" id="navigation"><a class="nav__link" href="index.html">Обзор</a><a class="nav__link" href="suburbs.html">Районы</a><a class="nav__link" href="objects.html">Объекты</a><a class="nav__link" href="map.html" aria-current="page">Карта</a><a class="nav__link" href="factors.html">Факторы</a><a class="nav__link" href="compare.html">Сравнение</a><a class="nav__link" href="mortgage.html">Ипотека</a><a class="nav__link" href="about.html">О данных</a></nav>
+<a class="nav__save" href="favorites.html" aria-label="Избранное" ><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Heart"></use></svg><span id="savedCount">0</span></a>
+<button type="button" class="nav__menu" aria-label="Меню разделов" aria-controls="navigation" aria-expanded="false"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Menu"></use></svg></button>
+</div></header>
+<main id="main" class="page__inner" tabindex="-1">
+<section class="hero">
+<img class="hero__media" src="images/skyline-960.webp" width="960" height="720" fetchpriority="high" loading="eager" alt="Городская застройка Мельбурна у реки Ярры" srcset="images/skyline-480.webp 480w, images/skyline-960.webp 960w" sizes="(min-width:1280px) 1200px, 100vw">
+<div class="hero__copy"><span class="page__overline">Мельбурн · 2016–2018</span><h1 id="heading">Карта продаж</h1>
+<p class="hero__lead" id="lead">Выберите группу точек, чтобы приблизить участок. Отдельный маркер открывает сведения о продаже.</p><p class="small">● Дом &nbsp; ◉ Квартира &nbsp; ■ Таунхаус &nbsp; · &nbsp; Число в круге — группа продаж</p></div></section>
+<div id="status" role="status" class="page__status">Загружаются данные…</div>
+<section class="section"><div class="section__head"><h2>Карта сделок</h2><label class="form__field">Тип жилья<select id="kind" ><option value="">Все типы</option><option value="h">Дом</option><option value="u">Квартира</option><option value="t">Таунхаус</option></select></label></div><p id="mapCount" role="status"></p><div class="report__map" id="map" role="region" aria-label="Карта Мельбурна с группами продаж"></div><div id="mapAlt" class=""></div></section><section class="section section__box" ><h2>Выбранная продажа</h2><div id="selected" class=""></div></section><section class="section section__split"><div><span class="page__overline">Практика анализа</span><h2>Где жильё дороже и почему</h2><p>Дорогие продажи встречаются и в центре, и за его пределами. Для проверки выберите на карте только дома. Увеличьте масштаб рядом с деловым центром и откройте несколько точек. Затем сдвиньте карту к востоку и повторите наблюдение. Сравнивайте дома с одинаковым числом комнат, иначе различие может объясняться размером жилья.</p><p>Число на круглом маркере показывает количество точек поблизости. По мере увеличения масштаба группа распадается на отдельные продажи. Большой круг указывает на плотность наблюдений в выборке. Для оценки уровня цен воспользуйтесь профилем района. Там учтены и сделки без координат, которые на карте увидеть невозможно.</p></div><img class="section__photo" src="images/river-960.webp" width="960" height="640" loading="lazy" alt="Набережная Ярры с видом на высотные здания" srcset="images/river-480.webp 480w, images/river-960.webp 960w" sizes="(min-width:768px) 560px, 100vw"></section><section class="section section--note" ><h2>Как проверить впечатление от карты</h2><p>В архиве у части объектов отсутствует широта или долгота. Поэтому пустой участок на схеме может означать пропуск сведений. Для публикации координаты округлены. Точка показывает приблизительное расположение и не позволяет надёжно определить здание или подъезд.</p><p>Одна и та же отметка иногда объединяет сделки разных дат. Чтобы рассмотреть их по отдельности, откройте группу при максимальном увеличении или воспользуйтесь списком под картой. В списке можно выбрать запись без мыши и открыть её характеристики в отдельном окне.</p><p>Сравните наблюдения на карте с медианами по интервалам расстояния. Если выводы расходятся, проверьте объём данных. На карту нанесена часть архива, а показатели на следующей странице рассчитаны по всем подходящим продажам.</p></section><section class="section__jump"><h2>Как меняется цена с расстоянием?</h2><a class="button button--orange" href="factors.html">Изучить факторы<svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#ArrowRight"></use></svg></a></section>
+</main>
+<footer class="page__foot"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a><span>Мельбурн · 2016–2018 · Австралийские доллары (AUD)</span><span>Данные <a href="https://www.kaggle.com/datasets/anthonypino/melbourne-housing-market">Tony Pino · Kaggle</a> · <a href="about.html">Методика</a></span></div></footer>
+<div class="page__notice" role="status" id="notice"></div>
+<dialog class="modal" id="modal" aria-modal="true" aria-labelledby="modalTitle"><div class="modal__inner">
+<div class="section__head"><h2 id="modalTitle">Справка</h2><button type="button" class="button button--icon" id="close" aria-label="Закрыть окно"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#X"></use></svg></button></div>
+<div id="modalBody"></div></div></dialog>
+<noscript>Для загрузки показателей и работы инструментов включите JavaScript.</noscript>
+</body></html>

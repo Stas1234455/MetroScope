@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог районов — MetroScope</title>
+<meta name="description" content="Найдите район по названию или сравните цены на выбранный тип жилья.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+<link rel="stylesheet" href="style.css">
+<script defer src="js/core.js"></script>
+<script defer src="js/suburbs.js"></script>
+</head>
+<body data-page="suburbs">
+<a class="page__skip" href="#main">К содержанию</a>
+<header class="nav"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a>
+<nav class="nav__links" aria-label="Разделы" id="navigation"><a class="nav__link" href="index.html">Обзор</a><a class="nav__link" href="suburbs.html" aria-current="page">Районы</a><a class="nav__link" href="objects.html">Объекты</a><a class="nav__link" href="map.html">Карта</a><a class="nav__link" href="factors.html">Факторы</a><a class="nav__link" href="compare.html">Сравнение</a><a class="nav__link" href="mortgage.html">Ипотека</a><a class="nav__link" href="about.html">О данных</a></nav>
+<a class="nav__save" href="favorites.html" aria-label="Избранное" ><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Heart"></use></svg><span id="savedCount">0</span></a>
+<button type="button" class="nav__menu" aria-label="Меню разделов" aria-controls="navigation" aria-expanded="false"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Menu"></use></svg></button>
+</div></header>
+<main id="main" class="page__inner" tabindex="-1">
+<section class="hero">
+<img class="hero__media" src="images/river-960.webp" width="960" height="640" fetchpriority="high" loading="eager" alt="Набережная Ярры с видом на высотные здания" srcset="images/river-480.webp 480w, images/river-960.webp 960w" sizes="(min-width:1280px) 1200px, 100vw">
+<div class="hero__copy"><span class="page__overline">Мельбурн · 2016–2018</span><h1 id="heading">Каталог районов</h1>
+<p class="hero__lead" id="lead">Найдите район по названию или сравните цены на выбранный тип жилья.</p><label class="form__field">Название района<input id="query" type="search" placeholder="Например, Richmond" autocomplete="off"></label></div></section>
+<div id="status" role="status" class="page__status">Загружаются данные…</div>
+<section class="section"><h2 class="page__hidden">Параметры каталога</h2><details class="section__box" open data-filter><summary>Фильтры и порядок выдачи</summary><div class="form form--filters"><label class="form__field">Регион<select id="region" ><option value="">Все регионы</option></select></label><label class="form__field">Тип жилья<select id="kind" ><option value="">Все типы</option><option value="h">Дом</option><option value="u">Квартира</option><option value="t">Таунхаус</option></select></label><label class="form__field">Сортировка<select id="sort" ><option value="desc">Сначала дороже</option><option value="asc">Сначала дешевле</option><option value="count">Больше продаж</option><option value="name">По названию</option></select></label><button type="button" class="button button--pale" id="reset">Сбросить</button></div></details></section><section class="section"><div class="section__head"><h2>Районы</h2><span id="found" role="status"></span></div><div id="results" class="section__grid"></div></section><section class="section section--note" ><h2>Почему небольшие группы скрыты</h2><p>В каталоге показаны районы, где известно хотя бы десять цен подтверждённых продаж. В малой группе одна новая сделка может заметно сдвинуть середину ряда. Ограничение действует на район в целом. После выбора типа жилья число подходящих записей иногда оказывается меньше десяти. Оно указано на карточке, чтобы небольшую группу можно было распознать до сравнения.</p></section><nav aria-label="Страницы каталога" class="section__pager" id="pagination"></nav><section class="section " ><h2>Как уточнить поиск</h2><div class="section__box"><details><summary>Как найти район по части названия?</summary><p>Начните с нескольких букв латиницей. Например, запрос rich покажет названия, в которых эти символы встречаются подряд. Регистр букв значения не имеет. Для проверки написания временно уберите ограничения по типу жилья и региону. Кнопка сброса возвращает весь перечень и первую страницу.</p></details><details><summary>Что изменит выбор типа жилья?</summary><p>При выборе квартиры меняются и медиана, и количество наблюдений на карточке. В перечне остаются районы, в которых есть хотя бы одна проданная квартира. Если упорядочить выдачу по количеству, первой окажется наиболее многочисленная группа квартир. Сведения по другим типам сохраняются в полном профиле.</p></details><details><summary>Как составить короткий список?</summary><p>Сначала сравните районы внутри одного региона города. Откройте быстрый просмотр и проверьте расстояние до центра. Нажмите на сердце рядом с названием, чтобы вернуться к району через избранное. Для анализа различий перейдите в раздел сравнения и выберите два названия. Совпадение общей цены ещё не означает сходства рынка частных домов.</p></details><details><summary>Что означает регион?</summary><p>Это укрупнённая территория из исходного файла. Её границы объединяют разные по размеру районы. Перечень регионов показывает количество продаж по всей территории до выбора типа жилья. Значение округлено только при выводе денежных сумм на экран.</p></details></div></section><section class="section__jump"><h2>Нужны отдельные сделки?</h2><a class="button button--orange" href="objects.html">К объектам<svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#ArrowRight"></use></svg></a></section>
+</main>
+<footer class="page__foot"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a><span>Мельбурн · 2016–2018 · Австралийские доллары (AUD)</span><span>Данные <a href="https://www.kaggle.com/datasets/anthonypino/melbourne-housing-market">Tony Pino · Kaggle</a> · <a href="about.html">Методика</a></span></div></footer>
+<div class="page__notice" role="status" id="notice"></div>
+<dialog class="modal" id="modal" aria-modal="true" aria-labelledby="modalTitle"><div class="modal__inner">
+<div class="section__head"><h2 id="modalTitle">Справка</h2><button type="button" class="button button--icon" id="close" aria-label="Закрыть окно"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#X"></use></svg></button></div>
+<div id="modalBody"></div></div></dialog>
+<noscript>Для загрузки показателей и работы инструментов включите JavaScript.</noscript>
+</body></html>
