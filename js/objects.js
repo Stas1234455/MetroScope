@@ -21,7 +21,7 @@ start(['sales'],()=>{
   rows.sort(cmp[$('sort').value]);render();
  }
  $('filter').onsubmit=e=>{e.preventDefault();filter();};
- $('reset').onclick=()=>{$('filter').reset();filter();};
+ $('reset').onclick=()=>{HTMLFormElement.prototype.reset.call($('filter'));filter();};
  $('results').onclick=e=>{
   const b=e.target.closest('[data-match]');if(!b)return;
   const id=+b.dataset.match;

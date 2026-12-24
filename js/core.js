@@ -8,7 +8,8 @@ const dateText=s=>s.split('-').reverse().join('.');
 const types={h:'Дом',u:'Квартира',t:'Таунхаус'};
 const method={S:'Продажа',SP:'До аукциона',SA:'После аукциона'};
 const regs={'Northern Metropolitan':'Север города','Southern Metropolitan':'Юг города','Western Metropolitan':'Запад города','Eastern Metropolitan':'Восток города','South-Eastern Metropolitan':'Юго-восток города','Northern Victoria':'Север штата Виктория','Eastern Victoria':'Восток штата Виктория','Western Victoria':'Запад штата Виктория','Unknown':'Регион неизвестен'};
-const ico=n=>`<svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#${n}"></use></svg>`;
+const iconFile=location.protocol==='file:'?'':'images/icons.svg';
+const ico=n=>`<svg class="page__icon" aria-hidden="true"><use href="${iconFile}#${n}"></use></svg>`;
 const button=(t,attr,cls='button--pale')=>`<button type="button" class="button ${cls}" ${attr}>${t}</button>`;
 const link=(href,t,cls='')=>`<a class="button ${cls}" href="${esc(href)}">${t} ${ico('ArrowRight')}</a>`;
 const profile=name=>'suburb.html?name='+encodeURIComponent(name);
@@ -39,7 +40,16 @@ function fail(message,retry=true){
 }
 async function start(files,callback){
  try{
-  await Promise.all(files.map(async k=>{
+  if(location.protocol==='file:'){
+   await new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src='js/portable.js';
+    script.onload=resolve;script.onerror=reject;document.head.append(script);
+   });
+   const svg=new DOMParser().parseFromString(window.localIcons,'image/svg+xml').documentElement;
+   svg.setAttribute('style','position:absolute;width:0;height:0');svg.setAttribute('aria-hidden','true');document.body.prepend(document.importNode(svg,true));
+   document.querySelectorAll('use').forEach(el=>el.setAttribute('href','#'+el.getAttribute('href').split('#').at(-1)));
+   for(const k of files)data[k]=window.localData[k];
+  }else await Promise.all(files.map(async k=>{
    const response=await fetch('data/'+k+'.json');
    if(!response.ok)throw Error(k+' HTTP '+response.status);
    const v=await response.json();

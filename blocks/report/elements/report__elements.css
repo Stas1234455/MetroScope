@@ -7,3 +7,9 @@
 .report__pin{background:var(--accent);border:3px solid var(--deep)}
 .report__area{font:700 12px/1 var(--body);color:#375568;text-shadow:1px 1px 1px white;white-space:nowrap}
 .report__caption{background:#f0f5f8;font-size:15px;padding:16px;border-radius:12px;margin-top:12px}
+
+.report__toolbar{margin-top:12px;display:flex;justify-content:flex-end}
+.report__toolbar .leaflet-control-zoom{display:flex;gap:6px;border:none;box-shadow:none;float:none;margin:0}
+.report__toolbar .leaflet-control-zoom a{display:grid;place-items:center;width:44px;height:44px;background:#22577a;color:#fff;font:700 22px var(--body);border:0;border-radius:10px;text-decoration:none}
+.report__toolbar .leaflet-control-zoom a:hover{background:#133b56}
+.leaflet-marker-icon.report__area{pointer-events:none}

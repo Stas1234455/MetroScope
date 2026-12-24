@@ -4,7 +4,11 @@ start(['sales'],()=>{
  const available=typeof window.L!=='undefined'&&typeof L.markerClusterGroup==='function'&&Array.isArray(window.districtLines);
  let map,group;
  if(available){
-  map=L.map('map',{minZoom:9,maxZoom:17,scrollWheelZoom:false,maxBounds:[[-38.5,144.2],[-37,145.8]]}).setView([-37.84,144.99],innerWidth>=768?11:10);
+  map=L.map('map',{zoomControl:false,minZoom:9,maxZoom:17,scrollWheelZoom:false,maxBounds:[[-38.5,144.2],[-37,145.8]]}).setView([-37.84,144.99],innerWidth>=768?11:10);
+  const controls=L.control.zoom({zoomInTitle:'Приблизить',zoomOutTitle:'Отдалить'}).addTo(map);
+  const toolbar=document.createElement('div');
+  toolbar.className='report__toolbar';toolbar.append(controls.getContainer());
+  $('map').before(toolbar);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com/">Leaflet</a>');
   map.attributionControl.addAttribution('Схема Виктории · <a href="https://github.com/tonywr71/GeoJson-Data">GeoJson-Data</a>');
   const renderer=L.canvas({padding:.2});
@@ -29,7 +33,7 @@ start(['sales'],()=>{
    const label='№ '+s.id+' · '+s.name+' · '+types[s.type]+' · '+money(s.price);
    $('pick').add(new Option(label,s.id));
    if(available){
-    const m=L.marker([s.lat,s.lon],{title:label,alt:label,icon:L.divIcon({className:'report__pin report__pin--'+s.type,iconSize:[19,19]})});
+    const m=L.marker([s.lat,s.lon],{title:label,alt:label,icon:L.divIcon({className:'report__pin report__pin--'+s.type,iconSize:[26,26]})});
     m.on('click',()=>choose(s,true));markers.push(m);byId.set(s.id,m);
    }
   }
