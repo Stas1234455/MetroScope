@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сравнение районов — MetroScope</title>
+<meta name="description" content="Сопоставьте цены домов, квартир и таунхаусов за один период. Переключайте медиану и среднюю цену на диаграмме.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<script defer src="vendor/chart/chart.umd.js"></script>
+<link rel="stylesheet" href="style.css">
+<script defer src="js/core.js"></script>
+<script defer src="js/compare.js"></script>
+</head>
+<body data-page="compare">
+<a class="page__skip" href="#main">К содержанию</a>
+<header class="nav"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a>
+<nav class="nav__links" aria-label="Разделы" id="navigation"><a class="nav__link" href="index.html">Обзор</a><a class="nav__link" href="suburbs.html">Районы</a><a class="nav__link" href="objects.html">Объекты</a><a class="nav__link" href="map.html">Карта</a><a class="nav__link" href="factors.html">Факторы</a><a class="nav__link" href="compare.html" aria-current="page">Сравнение</a><a class="nav__link" href="mortgage.html">Ипотека</a><a class="nav__link" href="about.html">О данных</a></nav>
+<a class="nav__save" href="favorites.html" aria-label="Избранное" ><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Heart"></use></svg><span id="savedCount">0</span></a>
+<button type="button" class="nav__menu" aria-label="Меню разделов" aria-controls="navigation" aria-expanded="false"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Menu"></use></svg></button>
+</div></header>
+<main id="main" class="page__inner" tabindex="-1">
+<section class="hero">
+<img class="hero__media" src="images/night-960.webp" width="960" height="639" fetchpriority="high" loading="eager" alt="Вечерний Мельбурн и огни на берегах Ярры" srcset="images/night-480.webp 480w, images/night-960.webp 960w" sizes="(min-width:1280px) 1200px, 100vw">
+<div class="hero__copy"><span class="page__overline">Мельбурн · 2016–2018</span><h1 id="heading">Сравнение районов</h1>
+<p class="hero__lead" id="lead">Сопоставьте цены домов, квартир и таунхаусов за один период. Переключайте медиану и среднюю цену на диаграмме.</p></div></section>
+<div id="status" role="status" class="page__status">Загружаются данные…</div>
+<section class="section section__box" ><h2>Выбор пары</h2><div class="form"><label class="form__field">Первый район<select id="first" ></select></label><label class="form__field">Второй район<select id="second" ></select></label><p class="form__error" id="pairError" role="alert"></p></div></section><section class="section " id="pairSection"><h2>Показатели двух районов</h2><div id="pair" class=""></div><div class="section__actions"><button type="button" class="button button--pale" id="expandPair"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Maximize2"></use></svg>Открыть таблицу</button><button type="button" class="button button--pale" data-help="median"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#Info"></use></svg>Как читать показатели</button></div></section><section class="section section__box" id="diffSection"><h2>Разница в ценах</h2><div id="diff" class=""></div><div class="report__chart"><canvas id="bars" role="img" aria-label="Сопоставление районов по медиане или среднему" aria-describedby="barsText"></canvas></div><p class="report__caption" id="barsText"></p><details><summary>Показать значения таблицей</summary><div id="barsData" class=""></div></details><label class="form__field">Показатель диаграммы<select id="measure" ><option value="median">Медианная цена</option><option value="mean">Средняя цена</option></select></label></section><section class="section " ><h2>Как сравнивать районы</h2><div class="section__box"><details><summary>Почему сравнение начинается с численности?</summary><p>Из двух районов с одинаковой медианой в одном могли зарегистрировать десятки продаж, в другом несколько сотен. Результат малой группы сильнее зависит от состава конкретных объектов. Сначала посмотрите число продаж во всём районе, затем проверьте количество для нужного типа жилья.</p></details><details><summary>В каких случаях важен тип жилья?</summary><p>Представьте, что в первой части города чаще продаются отдельные дома, а во второй преобладают квартиры. Общая медиана первой группы может оказаться выше даже при близкой стоимости квартир. Сопоставьте одну и ту же строку таблицы и оцените, сохраняется ли направление разницы.</p></details><details><summary>Откуда берётся процент различия?</summary><p>Из цены первого района вычитается цена второго. Полученная разность делится на цену второго района и умножается на сто. После перестановки районов меняется база расчёта, поэтому абсолютная величина процента также может измениться. Сумма разницы в австралийских долларах сохраняет величину и меняет знак.</p></details><details><summary>Когда полезно среднее арифметическое?</summary><p>Среднее показывает, какая сумма пришлась бы на одну продажу при равномерном распределении общей стоимости. Оно реагирует на дорогие объекты. Переключите показатель под диаграммой и сравните разрыв со значением для медианы. Такое сопоставление помогает заметить асимметрию распределения, но не раскрывает причины различий.</p></details></div></section><section class="section " id="pairNav"><h2>Профили выбранных районов</h2><div id="pairLinks" class="section__actions"></div></section><section class="section__jump"><h2>Нужна сумма ежемесячного платежа?</h2><a class="button button--orange" href="mortgage.html">К расчёту<svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#ArrowRight"></use></svg></a></section>
+</main>
+<footer class="page__foot"><div class="page__inner"><a class="nav__brand" href="index.html"><img alt="" width="42" height="42" src="images/logo.svg">MetroScope</a><span>Мельбурн · 2016–2018 · Австралийские доллары (AUD)</span><span>Данные <a href="https://www.kaggle.com/datasets/anthonypino/melbourne-housing-market">Tony Pino · Kaggle</a> · <a href="about.html">Методика</a></span></div></footer>
+<div class="page__notice" role="status" id="notice"></div>
+<dialog class="modal" id="modal" aria-modal="true" aria-labelledby="modalTitle"><div class="modal__inner">
+<div class="section__head"><h2 id="modalTitle">Справка</h2><button type="button" class="button button--icon" id="close" aria-label="Закрыть окно"><svg class="page__icon" aria-hidden="true"><use href="images/icons.svg#X"></use></svg></button></div>
+<div id="modalBody"></div></div></dialog>
+<noscript>Для загрузки показателей и работы инструментов включите JavaScript.</noscript>
+</body></html>
