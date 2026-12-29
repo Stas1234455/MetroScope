@@ -1,4 +1,5 @@
 @echo off
+rem Start the MetroScope website locally on Windows.
 cd /d "%~dp0"
 where node >nul 2>nul
 if not errorlevel 1 (
