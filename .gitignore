@@ -1,3 +1,4 @@
+# Исключения файлов из системы Git
 node_modules/
 __pycache__/
 .ipynb_checkpoints/
